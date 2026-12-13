@@ -1,4 +1,6 @@
 [build]
+# cache shared toolchain invocations across CI jobs
+rustc-wrapper = ".cargo/w.sh"
 rustflags = [
     "-Dclippy::correctness",
     "-Dclippy::suspicious",
