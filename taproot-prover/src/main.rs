@@ -165,6 +165,7 @@ struct Args {
     #[arg(long)]
     bonsai_api_key: String,
 
+    /// Address of the deployed TaprootRegister contract that receives the callback.
     #[arg(long)]
     taproot_derive_address: String,
 }
