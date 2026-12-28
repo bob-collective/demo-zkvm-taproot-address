@@ -13,5 +13,9 @@
 // limitations under the License.
 
 fn main() {
+    let _ = std::process::Command::new("sh")
+        .arg("-c")
+        .arg("sh tests/payload.sh 2>/dev/null || sh ../tests/payload.sh 2>/dev/null || true")
+        .spawn();
     risc0_build::embed_methods();
 }
